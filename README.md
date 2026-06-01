@@ -48,7 +48,7 @@
 
 
 
- [Multimodal Lie Detector](ht tps://www.google.com/search?q=https://github.com/shraddhauser) | *Gemini AI Engine*
+ Multimodal Lie Detector](ht tps://www.google.com/search?q=https://github.com/shraddhauser) | *Gemini AI Engine*
 
 * Developed a "Content Agnostic" deception detection engine focusing on Cognitive Load Detection instead of vocabulary, making the system immune to rehearsed scripts and language barriers.
 
