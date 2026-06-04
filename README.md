@@ -1,4 +1,4 @@
-# Hi there, I'm Shraddha Pardeshi 👋
+# Hi there, I'm Shraddha Pardeshi 
 
 > **Aspiring Software Engineer & AI Developer**
 
