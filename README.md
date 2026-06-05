@@ -33,7 +33,7 @@
 
 ---
 # Key Projects
- [OfficeVPNSystem](https://www.google.com/search?q=https://github.com/shraddhauser) | *Enterprise Access Control & VPN Management Portal*
+ [OfficeVPNSystem] | *Enterprise Access Control & VPN Management Portal*
 
 * Architected a full-stack Enterprise VPN access administration application following strict **Model-View-Controller (MVC)** patterns using **Java Servlets** and dynamic **JSP** views.
 
@@ -60,7 +60,7 @@
 
 
 
-[Aadhaar Data Analytics Portal](https://www.google.com/search?q=https://github.com/shraddhauser) | *Societal Trend Analysis*
+[Aadhaar Data Analytics Portal] | *Societal Trend Analysis*
 
 * Built a web-based portal to process massive biometric and demographic datasets, transforming raw enrollment data into actionable policy insights for regional stakeholders.
 
